@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="0" start="node6" appversion="7.1.8" apprev="20986">
+  <panorama hideabout="1" id="node5">
+    <input leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0" leveltilesize="510" height="1944" levelingroll="0" levelbiashidpi="1.000" width="1944" overlap="1">
+      <level preload="0" height="1944" predecode="0" width="1944"/>
+      <level preload="0" height="972" predecode="0" width="972"/>
+      <level preload="1" height="486" predecode="1" width="486"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="98.361" projection="4" tilt="-7.92221" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360" fov="140"/>
+    </view>
+    <userdata nodeid="node5" description="" heading="0" comment="" tags="Mainhall" datetime="14-12-2025 11:49 AM" info="" customnodeid="" copyright="" latitude="" author="" longitude="" source="" title="In Stage"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" border="1" backgroundalpha="1" enabled="1" background="1" width="180"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" mode="0" handcursor="1" backgroundalpha="0.25098"/>
+      <hotspot description="" pan="-260.23" skinid="ht_node" url="{node6}" tilt="-9.48" target="" id="Point01" title="Stage Front"/>
+      <hotspot description="" pan="-260.48" skinid="ht_node" url="{node7}" tilt="-0.02" target="" id="Point02" title="Decoration"/>
+      <hotspot description="Main Dining Hall&#xa;&#xa;A dedicated dining area designed to serve large crowds efficiently.&#xa;&#xa;Capacity: Up to 1500 guests for traditional Sadhya&#xa;&#xa;Spacious and well-ventilated&#xa;&#xa;Ideal for weddings, receptions, and celebrations requiring fast, smooth serving arrangements" pan="-223.36" skinid="ht_info" url="" tilt="-8.96" target="" id="Point03" title="Main Dining Hall Info"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" blendcolor="0x000000" zoomin="0" zoomout="0" zoomafteroutfov="40" zoomoutpause="1" blendtime="1" zoomafterinfov="140" type="crossdissolve" zoomfov="40" enabled="1" delay="none"/>
+    <autorotate startloaded="0" noderandom="1" useanimation="0" nodefilter="" speed="0.100" nodedelay="0.00" horizonfromdefview="0" returntohorizon="0.000" enabled="1" delay="5.00"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" simulatemass="1" invertwheel="0" invertcontrol="1" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node6">
+    <input leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0" leveltilesize="510" height="1944" levelingroll="0" levelbiashidpi="1.000" width="1944" overlap="1">
+      <level preload="0" height="1944" predecode="0" width="1944"/>
+      <level preload="0" height="972" predecode="0" width="972"/>
+      <level preload="1" height="486" predecode="1" width="486"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="-89.1488" projection="4" tilt="2.67339" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360" fov="140"/>
+    </view>
+    <userdata nodeid="node6" description="" heading="0" comment="" tags="Mainhall" datetime="14-12-2025 11:47 AM" info="" customnodeid="" copyright="" latitude="" author="" longitude="" source="" title="Stage Front"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" border="1" backgroundalpha="1" enabled="1" background="1" width="180"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" mode="0" handcursor="1" backgroundalpha="0.25098"/>
+      <hotspot description="" pan="-88.45" skinid="ht_node" url="{node5}" tilt="0.88" target="" id="Point01" title="In Stage"/>
+      <hotspot description="" pan="-269.03" skinid="ht_node" url="{node7}" tilt="-9.16" target="" id="Point02" title="Decoration"/>
+      <hotspot description="" pan="-268.78" skinid="ht_node" url="{node8}" tilt="7.69" target="" id="Point03" title="Balcony"/>
+      <hotspot description="Main Dining Hall&#xa;&#xa;A dedicated dining area designed to serve large crowds efficiently.&#xa;&#xa;Capacity: Up to 1500 guests for traditional Sadhya&#xa;&#xa;Spacious and well-ventilated&#xa;&#xa;Ideal for weddings, receptions, and celebrations requiring fast, smooth serving arrangements" pan="-141.96" skinid="ht_info" url="" tilt="-12.44" target="" id="Point04" title="Main Dining Hall Info"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" blendcolor="0x000000" zoomin="0" zoomout="0" zoomafteroutfov="40" zoomoutpause="1" blendtime="1" zoomafterinfov="140" type="crossdissolve" zoomfov="40" enabled="1" delay="none"/>
+    <autorotate startloaded="0" noderandom="1" useanimation="0" nodefilter="" speed="0.100" nodedelay="0.00" horizonfromdefview="0" returntohorizon="0.000" enabled="1" delay="5.00"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" simulatemass="1" invertwheel="0" invertcontrol="1" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node7">
+    <input leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0" leveltilesize="510" height="1944" levelingroll="0" levelbiashidpi="1.000" width="1944" overlap="1">
+      <level preload="0" height="1944" predecode="0" width="1944"/>
+      <level preload="0" height="972" predecode="0" width="972"/>
+      <level preload="1" height="486" predecode="1" width="486"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="86.6872" projection="4" tilt="2.41586" fov="127.478"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360" fov="140"/>
+    </view>
+    <userdata nodeid="node7" description="" heading="0" comment="" tags="Mainhall" datetime="14-12-2025 01:45 PM" info="" customnodeid="" copyright="" latitude="" author="" longitude="" source="" title="Decoration"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" border="1" backgroundalpha="1" enabled="1" background="1" width="180"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" mode="0" handcursor="1" backgroundalpha="0.25098"/>
+      <hotspot description="" pan="-92.03" skinid="ht_node" url="{node6}" tilt="-5.17" target="" id="Point01" title="Stage Front"/>
+      <hotspot description="" pan="-276.15" skinid="ht_node" url="{node8}" tilt="33.34" target="" id="Point02" title="Balcony"/>
+      <hotspot description="Main Dining Hall&#xa;&#xa;A dedicated dining area designed to serve large crowds efficiently.&#xa;&#xa;Capacity: Up to 1500 guests for traditional Sadhya&#xa;&#xa;Spacious and well-ventilated&#xa;&#xa;Ideal for weddings, receptions, and celebrations requiring fast, smooth serving arrangements" pan="-150.48" skinid="ht_info" url="" tilt="-9.88" target="" id="Point03" title="Main Dining Hall Info"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" blendcolor="0x000000" zoomin="0" zoomout="0" zoomafteroutfov="40" zoomoutpause="1" blendtime="1" zoomafterinfov="140" type="crossdissolve" zoomfov="40" enabled="1" delay="none"/>
+    <autorotate startloaded="0" noderandom="1" useanimation="0" nodefilter="" speed="0.100" nodedelay="0.00" horizonfromdefview="0" returntohorizon="0.000" enabled="1" delay="5.00"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" simulatemass="1" invertwheel="0" invertcontrol="1" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node8">
+    <input leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" levelingpitch="0" leveltilesize="510" height="1944" levelingroll="0" levelbiashidpi="1.000" width="1944" overlap="1">
+      <level preload="0" height="1944" predecode="0" width="1944"/>
+      <level preload="0" height="972" predecode="0" width="972"/>
+      <level preload="1" height="486" predecode="1" width="486"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="89.3694" projection="4" tilt="-0.712011" fov="127.478"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max scaletofit="1" pan="360" tilt="90" fovstereographic="330" fovfisheye="360" fov="140"/>
+    </view>
+    <userdata nodeid="node8" description="" heading="0" comment="" tags="Mainhall" datetime="14-12-2025 01:46 PM" info="" customnodeid="" copyright="" latitude="" author="" longitude="" source="" title="Balcony"/>
+    <hotspots height="20" wordwrap="1" width="180" smoothmovement="0">
+      <label textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" textcolor="0x000000" borderalpha="1" height="20" border="1" backgroundalpha="1" enabled="1" background="1" width="180"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" mode="0" handcursor="1" backgroundalpha="0.25098"/>
+      <hotspot description="" pan="-267.9" skinid="ht_node" url="{node7}" tilt="-7.86" target="" id="Point01" title="Decoration"/>
+      <hotspot description="" pan="-267.88" skinid="ht_node" url="{node6}" tilt="-2.52" target="" id="Point02" title="Stage Front"/>
+      <hotspot description="Main Dining Hall&#xa;&#xa;A dedicated dining area designed to serve large crowds efficiently.&#xa;&#xa;Capacity: Up to 1500 guests for traditional Sadhya&#xa;&#xa;Spacious and well-ventilated&#xa;&#xa;Ideal for weddings, receptions, and celebrations requiring fast, smooth serving arrangements" pan="-176.2" skinid="ht_info" url="" tilt="-10.1" target="" id="Point03" title="Main Dining Hall Info"/>
+      <hotspot description="Main Dining Hall&#xa;&#xa;A dedicated dining area designed to serve large crowds efficiently.&#xa;&#xa;Capacity: Up to 1500 guests for traditional Sadhya&#xa;&#xa;Spacious and well-ventilated&#xa;&#xa;Ideal for weddings, receptions, and celebrations requiring fast, smooth serving arrangements" pan="-0.2" skinid="ht_info" url="" tilt="-13.88" target="" id="Point04" title="Main Dining Hall Info"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" blendcolor="0x000000" zoomin="0" zoomout="0" zoomafteroutfov="40" zoomoutpause="1" blendtime="1" zoomafterinfov="140" type="crossdissolve" zoomfov="40" enabled="1" delay="none"/>
+    <autorotate startloaded="0" noderandom="1" useanimation="0" nodefilter="" speed="0.100" nodedelay="0.00" horizonfromdefview="0" returntohorizon="0.000" enabled="1" delay="5.00"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control contextprojections="0" lockedwheel="0" contextvr="1" lockedkeyboard="0" hideabout="1" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" simulatemass="1" invertwheel="0" invertcontrol="1" contextfullscreen="1" sensitivity="8" zoomcentercursor="1" rubberband="0"/>
+  </panorama>
+  <masternode>
+    <userdata description="" comment="" copyright="" tags="" author="" title=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>

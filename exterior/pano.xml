@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.8" apprev="20986" hassounds="1" start="node16">
+  <panorama id="node2" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-79.0095" tilt="-12.3965" fov="137.344"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="BanquetSpaces" info="" author="" heading="0" title="Fruit carving 1" nodeid="node2" datetime="14-12-2025 11:45 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-80.77" url="{node3}" target="" id="Point01" skinid="ht_node" description="" title="Fruit carving 2" tilt="1.16"/>
+      <hotspot pan="-112.55" url="{node4}" target="" id="Point02" skinid="ht_node" description="" title="Side" tilt="0.19"/>
+      <hotspot pan="-40.53" url="{node1}" target="" id="Point03" skinid="ht_node" description="" title="Corner" tilt="-1.81"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node3" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-84.6154" tilt="-15.0682" fov="126.967"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="BanquetSpaces" info="" author="" heading="0" title="Fruit carving 2" nodeid="node3" datetime="14-12-2025 11:44 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-185.5" url="{node2}" target="" id="Point01" skinid="ht_node" description="" title="Fruit carving 1" tilt="-1.2"/>
+      <hotspot pan="-304.29" url="{node1}" target="" id="Point02" skinid="ht_node" description="" title="Corner" tilt="-14.92"/>
+      <hotspot pan="-213.96" url="{node1}" target="" id="Point03" skinid="ht_node" description="" title="Corner" tilt="-0.3"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node1" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-60.2919" tilt="2.56366" fov="137.344"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="BanquetSpaces" info="" author="" heading="0" title="Corner" nodeid="node1" datetime="14-12-2025 11:43 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-142.89" url="{node2}" target="" id="Point01" skinid="ht_node" description="" title="Fruit carving 1" tilt="1.61"/>
+      <hotspot pan="-88.41" url="{node3}" target="" id="Point02" skinid="ht_node" description="" title="Fruit carving 2" tilt="2.84"/>
+      <hotspot pan="-67.27" url="{node4}" target="" id="Point03" skinid="ht_node" description="" title="Side" tilt="-2.92"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node4" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="53.0295" tilt="-4.53058" fov="126.967"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="BanquetSpaces" info="" author="" heading="0" title="Side" nodeid="node4" datetime="14-12-2025 11:41 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-297.96" url="{node2}" target="" id="Point01" skinid="ht_node" description="" title="Fruit carving 1" tilt="-0.99"/>
+      <hotspot pan="-323.3" url="{node3}" target="" id="Point02" skinid="ht_node" description="" title="Fruit carving 2" tilt="-1.59"/>
+      <hotspot pan="-0.15" url="{node1}" target="" id="Point03" skinid="ht_node" description="" title="Corner" tilt="-3.36"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node7" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-87.7233" tilt="3.90484" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Mainhall" info="" author="" heading="0" title="Stage front" nodeid="node7" datetime="14-12-2025 11:47 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-269.29" url="{node6}" target="" id="Point01" skinid="ht_node" description="" title="Decoration" tilt="-9.68"/>
+      <hotspot pan="-277.91" url="{node5}" target="" id="Point02" skinid="ht_node" description="" title="Balcony" tilt="3.03"/>
+      <hotspot pan="-88.03" url="{node8}" target="" id="Point03" skinid="ht_node" description="" title="Stage" tilt="-9.83"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node8" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="99.6806" tilt="2.67676" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Mainhall" info="" author="" heading="0" title="Stage" nodeid="node8" datetime="14-12-2025 11:49 AM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-260.16" url="{node7}" target="" id="Point01" skinid="ht_node" description="" title="Stage front" tilt="-15.27"/>
+      <hotspot pan="-260.27" url="{node6}" target="" id="Point02" skinid="ht_node" description="" title="Decoration" tilt="-6.68"/>
+      <hotspot pan="-267.29" url="{node5}" target="" id="Point03" skinid="ht_node" description="" title="Balcony" tilt="1.55"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node6" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="86.5932" tilt="-0.0392617" fov="126.967"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Mainhall" info="" author="" heading="0" title="Decoration" nodeid="node6" datetime="14-12-2025 01:45 PM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-314.6" url="{node5}" target="" id="Point01" skinid="ht_node" description="" title="Balcony" tilt="3.5"/>
+      <hotspot pan="-92.8" url="{node8}" target="" id="Point02" skinid="ht_node" description="" title="Stage" tilt="0.19"/>
+      <hotspot pan="-92.67" url="{node7}" target="" id="Point03" skinid="ht_node" description="" title="Stage front" tilt="-12.62"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node5" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="91.9072" tilt="2.73484" fov="126.967"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Mainhall" info="" author="" heading="0" title="Balcony" nodeid="node5" datetime="14-12-2025 01:46 PM"/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-268.59" url="{node7}" target="" id="Point01" skinid="ht_node" description="" title="Stage front" tilt="1.66"/>
+      <hotspot pan="-268.37" url="{node6}" target="" id="Point02" skinid="ht_node" description="" title="Decoration" tilt="-13.98"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node10" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="94.8994" tilt="-5.41811" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="MultipurposeHall" info="" author="" heading="0" title="Stage 2 Front View" nodeid="node10" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-266.58" url="{node11}" target="" id="Point01" skinid="ht_node" description="" title="Stage 2" tilt="-11.13"/>
+      <hotspot pan="-329.48" url="{node9}" target="" id="Point02" skinid="ht_node" description="" title="Buffet counter" tilt="-0.96"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node11" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="88.3594" tilt="-15.904" fov="117.015"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="MultipurposeHall" info="" author="" heading="0" title="Stage 2" nodeid="node11" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-94.06" url="{node10}" target="" id="Point01" skinid="ht_node" description="" title="Stage 2 Front View" tilt="-0.92"/>
+      <hotspot pan="-56.83" url="{node9}" target="" id="Point02" skinid="ht_node" description="" title="Buffet counter" tilt="0.2"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node9" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-111.701" tilt="-22.6091" fov="117.015"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="MultipurposeHall" info="" author="" heading="0" title="Buffet counter" nodeid="node9" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-256.32" url="{node10}" target="" id="Point01" skinid="ht_node" description="" title="Stage 2 Front View" tilt="-3.3"/>
+      <hotspot pan="-325.67" url="{node11}" target="" id="Point02" skinid="ht_node" description="" title="Stage 2" tilt="-1.57"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node13" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-9.96683" tilt="-12.5229" fov="117.015"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Outside" info="" author="" heading="0" title="Left side" nodeid="node13" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-288.86" url="{node15}" target="" id="Point01" skinid="ht_node" description="" title="Parking" tilt="6.96"/>
+      <hotspot pan="-342.96" url="{node16}" target="" id="Point02" skinid="ht_node" description="" title="Front view" tilt="-40.77"/>
+      <hotspot pan="-183.46" url="{node14}" target="" id="Point03" skinid="ht_node" description="" title="Night aerial shot" tilt="7.56"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node14" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="5.23416" tilt="-24.1714" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Outside" info="" author="" heading="0" title="Night aerial shot" nodeid="node14" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-347.53" url="{node16}" target="" id="Point01" skinid="ht_node" description="" title="Front view" tilt="-29.49"/>
+      <hotspot pan="-321.84" url="{node15}" target="" id="Point02" skinid="ht_node" description="" title="Parking" tilt="-11.23"/>
+      <hotspot pan="-352.73" url="{node13}" target="" id="Point03" skinid="ht_node" description="" title="Left side" tilt="-36.69"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node15" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="3.2114" tilt="-26.753" fov="117.373"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Outside" info="" author="" heading="0" title="Parking" nodeid="node15" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-70.41" url="{node16}" target="" id="Point01" skinid="ht_node" description="" title="Front view" tilt="-25.33"/>
+      <hotspot pan="-84.64" url="{node13}" target="" id="Point02" skinid="ht_node" description="" title="Left side" tilt="-12.65"/>
+      <hotspot pan="-108.71" url="{node14}" target="" id="Point03" skinid="ht_node" description="" title="Night aerial shot" tilt="4.7"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node16" hideabout="1">
+    <input overlap="1" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="1944" levelbias="0.400" width="1944">
+      <level height="1944" preload="0" predecode="0" width="1944"/>
+      <level height="972" preload="0" predecode="0" width="972"/>
+      <level height="486" preload="1" predecode="1" width="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" pan="-0.65" tilt="-11.74" fov="108.5"/>
+      <flyin projection="9" pan="-126.58" tilt="-90" fov="273.2"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata copyright="" source="" customnodeid="" description="" longitude="" comment="" latitude="" tags="Outside" info="" author="" heading="0" title="Front view" nodeid="node16" datetime=""/>
+    <hotspots height="20" wordwrap="1" smoothmovement="0" width="180">
+      <label width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1" border="1" background="1" height="20" borderradius="1" backgroundcolor="0xffffff" enabled="1" textalpha="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot pan="-145.63" url="{node14}" target="" id="Point01" skinid="ht_node" description="" title="Night aerial shot" tilt="11.68"/>
+      <hotspot pan="-112.25" url="{node13}" target="" id="Point02" skinid="ht_node" description="" title="Left side" tilt="-8.97"/>
+      <hotspot pan="-265.56" url="{node15}" target="" id="Point03" skinid="ht_node" description="" title="Parking" tilt="12.19"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" pan="-1.000" id="_background" ambientlevel="0.000" level="1.000" field="90.000" pansize="10.000" tiltsize="10.000" mode="0" loop="1" tilt="-1.000" nodechangekeep="1">
+        <source mono="0" url="media/Reflection - Samurai Zack  RFMNCM.mp3"/>
+      </sound>
+    </media>
+    <transition zoomin="0" zoomoutpause="1" zoomout="0" softedge="0" delay="none" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" blendtime="1" zoomafterinfov="140" enabled="1" zoomfov="40" zoomafteroutfov="40"/>
+    <autorotate speed="0.100" nodefilter="" horizonfromdefview="0" noderandom="1" nodedelay="0.00" delay="5.00" useanimation="0" returntohorizon="0.000" enabled="1" startloaded="0"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0"/>
+    <control zoomcentercursor="1" speedwheel="1" dblclickfullscreen="0" rubberband="0" invertwheel="0" contextfullscreen="1" sensitivity="8" lockedkeyboardzoom="0" contextprojections="0" lockedmouse="0" simulatemass="1" lockedwheel="0" hideabout="1" lockedkeyboard="0" contextvr="1" invertcontrol="1"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" author="" description="" title="Main" comment="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
